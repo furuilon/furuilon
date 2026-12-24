@@ -1,0 +1,104 @@
+{
+  "username": "furuilon",
+  "public_repos_count": 7,
+  "languages": [
+    {
+      "name": "Python",
+      "bytes": 669750,
+      "pct": 53.4
+    },
+    {
+      "name": "TypeScript",
+      "bytes": 267849,
+      "pct": 21.4
+    },
+    {
+      "name": "TeX",
+      "bytes": 76056,
+      "pct": 6.1
+    },
+    {
+      "name": "HTML",
+      "bytes": 71923,
+      "pct": 5.7
+    },
+    {
+      "name": "C++",
+      "bytes": 66963,
+      "pct": 5.3
+    },
+    {
+      "name": "Solidity",
+      "bytes": 49576,
+      "pct": 4.0
+    }
+  ],
+  "repos": [
+    {
+      "name": "chunkfence",
+      "url": "https://github.com/furuilon/chunkfence",
+      "description": "Checks that synthetic arrays round-trip through Dask, Xarray, and Zarr.",
+      "language": "Python",
+      "stars": 0,
+      "pushed": "2026-12-17"
+    },
+    {
+      "name": "crossgrid",
+      "url": "https://github.com/furuilon/crossgrid",
+      "description": "Static cross-platform support evidence scanner for Python projects.",
+      "language": "Python",
+      "stars": 0,
+      "pushed": "2026-12-17"
+    },
+    {
+      "name": "tagledger",
+      "url": "https://github.com/furuilon/tagledger",
+      "description": "Read-only Git tag drift audits from reviewable baselines.",
+      "language": "Python",
+      "stars": 0,
+      "pushed": "2026-12-17"
+    },
+    {
+      "name": "loop-hsb",
+      "url": "https://github.com/furuilon/loop-hsb",
+      "description": "Official PyTorch implementation of Loop-HSB: Spatio-Temporal Homomorphic Self-Bootstrapping for Tiny Recurrent Models (4.09M params, verifier-free)",
+      "language": "Python",
+      "stars": 0,
+      "pushed": "2026-12-03"
+    },
+    {
+      "name": "frl-chain",
+      "url": "https://github.com/furuilon/frl-chain",
+      "description": "My EVM Blockchain",
+      "language": "TypeScript",
+      "stars": 0,
+      "pushed": "2026-11-30"
+    },
+    {
+      "name": "MemAgent",
+      "url": "https://github.com/furuilon/MemAgent",
+      "description": "Active TypeScript · Python project.",
+      "language": "TypeScript",
+      "stars": 1,
+      "pushed": "2026-09-16"
+    }
+  ],
+  "prs": [
+    {
+      "repo": "localsend/localsend",
+      "number": 3887,
+      "title": "fix(core): prevent superseded prepare-download from clearing newer session",
+      "url": "https://github.com/localsend/localsend/pull/3887",
+      "status": "open",
+      "date": "2026-12-18"
+    },
+    {
+      "repo": "localsend/localsend",
+      "number": 3886,
+      "title": "fix(core): avoid panics on malformed tokens and future timestamps",
+      "url": "https://github.com/localsend/localsend/pull/3886",
+      "status": "open",
+      "date": "2026-12-18"
+    }
+  ]
+}

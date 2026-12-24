@@ -1,16 +1,16 @@
-name: Auto-Update Profile README
+name: Build Profile Bento SVGs
 
 on:
   schedule:
-    # 每 6 小时自动抓取最新仓库与公开动态并刷新 README
-    - cron: "0 */6 * * *"
+    # 每天自动检查一次；仅在仓库 / 语言 / 外部 PR 真正变化时才提交，不再刷空提交
+    - cron: "30 0 * * *"
   workflow_dispatch:
 
 permissions:
   contents: write
 
 jobs:
-  update:
+  build:
     runs-on: ubuntu-latest
     timeout-minutes: 5
 
@@ -18,20 +18,20 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Update README with live GitHub data
+      - name: Generate dual-theme SVGs and README
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GITHUB_USER: ${{ github.repository_owner }}
-        run: python3 .github/scripts/update_readme.py
+        run: python3 .github/scripts/build_profile.py
 
-      - name: Commit and push if changed
+      - name: Commit and push only if changed
         run: |
-          if git diff --quiet README.md; then
-            echo "README is already up to date."
+          git add README.md assets/
+          if git diff --cached --quiet; then
+            echo "No real profile changes — skipping commit."
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add README.md
-          git commit -m "chore: auto-sync live repos and activity"
+          git commit -m "chore(profile): refresh live SVG cards"
           git push
